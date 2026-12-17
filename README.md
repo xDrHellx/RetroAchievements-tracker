@@ -11,3 +11,5 @@ For info about how to use the tracker, see the [wiki](https://github.com/xDrHell
 
 The original repo seems to have been abandoned by its creator and collaborators. Plus, there are bugs to fix and other improvements to be made.
 Due to this, i've made this fork to fix everything myself and maintain the RA Tracker.
+
+_Note: The original repo has since then been updated using AI, however most issues persists and the code is still a mess, thus this fork remains._
