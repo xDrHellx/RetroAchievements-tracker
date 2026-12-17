@@ -147,7 +147,7 @@ namespace Retro_Achievement_Tracker.Tabs
 
             recentAchievementsMaxListLabel.Text = "Max List Size";
             recentAchievementsMaxListNumericUpDown.BackColor = numUpDownBackColor;
-            recentAchievementsMaxListNumericUpDown.Font = new Font("Verdana", 8.25F);
+            recentAchievementsMaxListNumericUpDown.Font = comboBoxFont;
             recentAchievementsMaxListNumericUpDown.ForeColor = Color.White;
             recentAchievementsMaxListNumericUpDown.Location = new Point(339, 62);
             recentAchievementsMaxListNumericUpDown.Margin = btnPanelMargin;
